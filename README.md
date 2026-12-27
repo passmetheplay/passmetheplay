@@ -13,10 +13,11 @@
 | **儿童英语单词卡官网** | <https://wordcard.englishserver.cloud/> | 10 大生活主题共 100 张 3D 毛绒单词卡真人发音点读、30 词动态视频试播、自动连播磨耳朵、听音选图与 A4 3×3 裁剪闪卡打印 |
 | **天天听英语官网** | <https://listen.englishserver.cloud/> | 买断制不自动续费的逐句英语精听工具（iOS / Android / 网页版），支持模糊字幕盲听、单句循环、影子跟读评分、外刊精读与离线字幕整理 |
 | **小妙学习工具总站** | <https://xiaomiao.englishserver.cloud/> | 免费开放带拼音田字格/米字格字帖生成、小学 85 首必背古诗词挖空默写打印、舒尔特方格计时、汉字转带声调拼音、86/98 五笔反查、普通话 50 题抽签与 LaTeX 公式速查 |
+| **StarWord 星词（浮世绘雅思背词）** | <https://star.mateby.com/> | 100 个雅思高频学术词现代浮世绘插画免费体验（10 大星座词群），含英美双音、FSRS 本地排程、词根助记、3:4 打卡海报与 `SW1:` 零账号同步码 |
 
 ## About (English)
 
-I build **free, ad-free, no-login, A4-printable static web study tools** for Chinese typing (Pinyin & 26-key touch typing), primary-school dictation worksheets, kids English flashcards, and sentence-by-sentence English listening practice. Progress stays strictly local in the browser.
+I build **free, ad-free, no-login, A4-printable static web study tools** for Chinese typing (Pinyin & 26-key touch typing), primary-school dictation worksheets, kids English flashcards, sentence-by-sentence English listening practice, and Ukiyo-e illustrated IELTS vocabulary flashcards. Progress stays strictly local in the browser.
 
 ## 公开说明、隐私政策与支持
 
